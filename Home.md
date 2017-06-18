@@ -1,4 +1,4 @@
-# Clippy - a simple clipboard content manager
+# Coming soon: Clippy - a simple clipboard content manager
 
 Clippy is a tool which is designed to get content from the clipoard and holding it in a list. Each list entry stands for content which can be copied back to the clipboard with a single mouse-click.
 
